@@ -48,9 +48,9 @@
 
 ## 📚 项目分类
 
-### 🤖 AI & 数据智能 (135个)
+### 🤖 AI & 数据智能 (136个)
 
-- [AI 应用工具](./docs/ai-applications.md) (70个) - 图像识别、翻译、知识库、大模型应用
+- [AI 应用工具](./docs/ai-applications.md) (71个) - 图像识别、翻译、知识库、大模型应用
 - [数据智能](./docs/ai-data-intelligence.md) (15个) - 数据处理、数据库管理、BI分析
 - [AI 部署与优化](./docs/ai-deployment.md) (50个) - AI服务部署、开发环境配置
 
