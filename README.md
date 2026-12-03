@@ -8,7 +8,7 @@
 
 **垃圾佬俱乐部，全网收集好玩的 Docker 项目**
 
-**📦 收录 506 精选项目，持续更新中**
+**📦 收录 507 精选项目，持续更新中**
 
 生命不息！折腾不止！
 
@@ -25,29 +25,29 @@
 
 ![](https://img.twoice.fun:666/i/2025/03/28/11gongzhonghao-2-2.png)
 
-### 最新动态
+---
 
-1、open claw智能体开发，打造龙虾王国，欢迎提需求：
+## 🌟 置顶推荐 · 洛书 AI Canvas（低价 AI 影视 / 漫剧创作工作台）
 
-[万神殿项目](https://phanthy.com/novels/landing/erbing)
+**在线使用**：<https://canvas.luoshu.wavesbig.cn>
 
-2、研究 **n8n** 工作流自动化，探索优秀 Docker 项目与 n8n 的结合落地。感兴趣的兄弟可以一起研究哈！
+基于开源项目 [*ddcat-ai/open-ai-canvas*（影策）](https://github.com/ddcat-ai/open-ai-canvas) 二次开发，接入自有低价渠道 —— 无限画布 + 剧本分镜 + 多模态生成 + Agent 工作流，主打一个**便宜可用**。
 
-📄 [n8n 实战落地项目文档](https://ai.feishu.cn/docx/Crzfdb5shoYN0DxYPSxc21CNnyh?from=from_copylink)
+| 能力 | 规格 | 价格 |
+|---|---|---|
+| 视频生成 | 480p | **¥0.06 / 秒** |
+| 视频生成 | 768p | **¥0.12 / 秒** |
+| 视频超分 | 1K | **¥0.08 / 秒** |
+| 视频超分 | 2K | **¥0.16 / 秒** |
+| 图片生成 | gpt-image-2.6 | **¥0.10 / 张** |
+
+🙏 **致谢原项目**：本项目站在 [ddcat-ai/open-ai-canvas](https://github.com/ddcat-ai/open-ai-canvas)（MIT 协议，官网 <https://yingce.tv>）的肩膀上，感谢原作者开源。此处致谢原项目与自家部署版本，两者请勿混淆。
+
+> 更多 AI 漫剧 / 短剧工具见 [Awesome 漫剧](https://github.com/TWO-ICE/awesome-manyu)
 
 ---
 
 > **标签说明**：⚠️已归档 = 上游仓库已归档（只读，能用但不再更新）· 🧊停更 = 超过 2 年无提交
-
-
-## 🌟 置顶推荐
-
-| 项目 | 简介 | 链接 |
-|------|------|------|
-| **NotionNav** | 基于 Notion 的导航站 | [项目](https://github.com/qazzxxx/NotionNav) · [教程](https://blog.qazz.site/docker/21a69253-5678-8042-b6eb-ed1b87c4c7e0) |
-| **cloudimgs** | Docker 部署的图床 | [项目](https://github.com/qazzxxx/cloudimgs) · [教程](https://blog.qazz.site/docker/22869253-5678-80b8-8c68-ea7a86a73889) |
-
----
 
 ## 📚 项目分类
 
@@ -57,10 +57,10 @@
 - [数据智能](./docs/ai-data-intelligence.md) (15个) - 数据处理、数据库管理、BI分析
 - [AI 部署与优化](./docs/ai-deployment.md) (49个) - AI服务部署、开发环境配置
 
-### 🛠️ 开发 & 运维 (138个)
+### 🛠️ 开发 & 运维 (139个)
 
 - [开发与运维](./docs/dev-ops.md) (78个) - 开发工具、CI/CD、容器管理、监控告警
-- [基础设施](./docs/infrastructure.md) (60个) - 存储方案、网络服务、消息队列
+- [基础设施](./docs/infrastructure.md) (61个) - 存储方案、网络服务、消息队列
 
 ### 🎨 多媒体 & 内容 (69个)
 
