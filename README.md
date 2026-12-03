@@ -7,9 +7,7 @@
 [![License](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](LICENSE)
 [![Projects](https://img.shields.io/badge/Projects-506-blue?style=flat-square)](#目录)
 
-**垃圾佬俱乐部，全网收集好玩的 Docker 项目**
-
-📦 收录 **506** 个精选项目 · 每个都配一键部署教程 · 生命不息，折腾不止！
+**垃圾佬俱乐部，全网 506 个好玩的 Docker 项目**
 
 </div>
 
