@@ -59,4 +59,5 @@ AI服务部署、开发环境配置、模型管理
 | 独角数卡 ⚠️已归档 | 搭建自动售货商城实现自动发货 | [点我查看](https://github.com/assimon/dujiaoka) | [查看教程](https://zhuanlan.zhihu.com/p/30380053677) | ![Star](https://img.shields.io/github/stars/assimon/dujiaoka?&label=) | ![Last Commit](https://img.shields.io/github/last-commit/assimon/dujiaoka?label) | 
 | DweebUI | 零配置模板化的Docker可视化工具 | [点我查看](https://github.com/lllllllillllllillll/DweebUI) | [查看教程](https://zhuanlan.zhihu.com/p/32482955614) | ![Star](https://img.shields.io/github/stars/lllllllillllllillll/DweebUI?&label=) | ![Last Commit](https://img.shields.io/github/last-commit/lllllllillllllillll/DweebUI?label) | 
 | DeepSeek-R1 | 用Docker在群晖部署大模型处理数据 | [点我查看](https://ollama.com/library/deepseek-r1) | [查看教程](https://zhuanlan.zhihu.com/p/32352441946) |  |  | 
+| Pi SoloHost CostGuard | 零依赖自托管 AI 成本路由、10 规则安全护栏与 Streamable HTTP MCP 服务器（多架构 Docker `linux/amd64,linux/arm64`） | [GitHub](https://github.com/xgbtxy/pi-solohost-costguard) | [部署文档](https://github.com/xgbtxy/pi-solohost-costguard#deploy-on-railway) |
 
