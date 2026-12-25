@@ -5,9 +5,9 @@
 [![GitHub Stars](https://img.shields.io/github/stars/TWO-ICE/Awesome-NAS-Docker?style=flat-square)](https://github.com/TWO-ICE/Awesome-NAS-Docker/stargazers)
 [![GitHub Forks](https://img.shields.io/github/forks/TWO-ICE/Awesome-NAS-Docker?style=flat-square)](https://github.com/TWO-ICE/Awesome-NAS-Docker/network/members)
 [![License](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](LICENSE)
-[![Projects](https://img.shields.io/badge/Projects-506-blue?style=flat-square)](#目录)
+[![Projects](https://img.shields.io/badge/Projects-507-blue?style=flat-square)](#目录)
 
-**垃圾佬俱乐部，全网 506 个好玩的 Docker 项目**
+**垃圾佬俱乐部，全网 507 个好玩的 Docker 项目**
 
 </div>
 
@@ -40,7 +40,7 @@
 | 想找什么 | 去哪看 | 项目数 |
 |---|---|---|
 | 🤖 AI 应用 / 大模型 / 知识库 | [AI & 数据智能](#ai) | 131 |
-| 🛠️ 开发工具 / 容器管理 / 监控告警 | [开发 & 运维](#devops) | 139 |
+| 🛠️ 开发工具 / 容器管理 / 监控告警 | [开发 & 运维](#devops) | 140 |
 | 🎨 影音转码 / 相册 / 流媒体 | [多媒体 & 内容](#media) | 69 |
 | 💼 团队协作 / RSS / 笔记 / 效率 | [协作 & 效率](#collab) | 122 |
 | 🏠 智能家居 / 家庭影音 | [家庭 & 生活](#home) | 34 |
@@ -72,7 +72,7 @@
 | 分类 | 项目数 | 涵盖 |
 |---|---|---|
 | [开发与运维](./docs/dev-ops.md) | 78 | 开发工具、CI/CD、容器管理、监控告警 |
-| [基础设施](./docs/infrastructure.md) | 61 | 存储方案、网络服务、消息队列 |
+| [基础设施](./docs/infrastructure.md) | 62 | 存储方案、网络服务、消息队列 |
 
 <a id="media"></a>
 
